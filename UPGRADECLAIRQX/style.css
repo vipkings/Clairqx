@@ -1,0 +1,174 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background: #000000;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+  padding: 30px;
+  background: #111;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.tiny-text {
+  font-size: 10px;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+button {
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 12px 25px;
+  margin: 6px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  background-color: #00ffff;
+  color: #000;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.4);
+}
+
+button:disabled {
+  background-color: #444;
+  color: #999;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+.social-links {
+  margin-top: 20px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.social-links a {
+  color: #00bfff;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+.info-menu {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.menu-toggle {
+  background-color: #111;
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  box-shadow: 0 0 10px #444;
+}
+
+.menu-content {
+  display: none;
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #1a1a1a;
+  color: #eee;
+  border-radius: 12px;
+  max-width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 14px;
+  text-align: left;
+}
+.menu-content h3 {
+  margin-top: 15px;
+  color: #00ffcc;
+}
+.menu-content a {
+  color: #00ffff;
+  text-decoration: underline;
+}
+#cryptoAiChat {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #000;
+  color: #fff;
+  padding: 12px 14px;
+  border-radius: 50%;
+  font-size: 20px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.4);
+  cursor: pointer;
+  z-index: 999;
+  transition: transform 0.3s ease;
+}
+
+#cryptoAiChat:hover {
+  transform: scale(1.1);
+}
+
+#cryptoChatContainer {
+  display: none;
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  width: 300px;
+  height: 380px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  z-index: 999;
+  overflow: hidden;
+  flex-direction: column;
+}
+
+#cryptoChatHeader {
+  background: #222;
+  color: #fff;
+  padding: 12px;
+  font-weight: bold;
+  text-align: center;
+}
+
+#cryptoChatMessages {
+  padding: 10px;
+  height: 270px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+.success-btn {
+  background-color: #24c87b;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  box-shadow: 0 0 12px rgba(36, 200, 123, 0.6);
+  margin-top: 16px;
+  animation: pop 0.3s ease-in-out;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
